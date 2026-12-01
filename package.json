@@ -1,0 +1,13 @@
+{
+  "name": "lld-prep",
+  "private": true,
+  "type": "module",
+  "description": "Low-Level Design prep in TypeScript (SDE-2 interviews)",
+  "scripts": {
+    "run:file": "tsx"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
